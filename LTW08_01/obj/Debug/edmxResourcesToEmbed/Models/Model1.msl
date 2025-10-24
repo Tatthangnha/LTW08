@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="qlTinModelStoreContainer" CdmEntityContainer="qlTinEntities">
+    <EntitySetMapping Name="Theloaitins">
+      <EntityTypeMapping TypeName="qlTinModel.Theloaitin">
+        <MappingFragment StoreEntitySet="Theloaitin">
+          <ScalarProperty Name="IDLoai" ColumnName="IDLoai" />
+          <ScalarProperty Name="Tentheloai" ColumnName="Tentheloai" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Tintucs">
+      <EntityTypeMapping TypeName="qlTinModel.Tintuc">
+        <MappingFragment StoreEntitySet="Tintuc">
+          <ScalarProperty Name="IDTin" ColumnName="IDTin" />
+          <ScalarProperty Name="idLoai" ColumnName="idLoai" />
+          <ScalarProperty Name="Tieudetin" ColumnName="Tieudetin" />
+          <ScalarProperty Name="Noidungtin" ColumnName="Noidungtin" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

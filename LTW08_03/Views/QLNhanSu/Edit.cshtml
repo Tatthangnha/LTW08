@@ -1,0 +1,81 @@
+﻿@model LTW08_03.Models.tbl_Employee
+
+@{
+    ViewBag.Title = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Edit</h2>
+
+
+@using (Html.BeginForm("Edit", "QLNhanSu", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true)
+
+    <fieldset>
+        <legend>Sua thong tin nhan vien</legend>
+
+        @Html.HiddenFor(model => model.Id)
+        @Html.HiddenFor(model => model.Avatar)
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.Name, new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.Name, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.Name, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.Gender, new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+
+                @Html.DropDownListFor(model => model.Gender, (SelectList)ViewBag.Gender, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Gender, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.City, new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.City, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.City, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Hiển thị ảnh cũ và chọn ảnh mới *@
+        <div class="form-group">
+            @Html.Label("Ảnh hiện tại", new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                <img src="@Url.Content("~/Content/Avatar/" + Model.Avatar)" width="120px" />
+                <br /><br />
+                <label>Chọn ảnh mới (nếu muốn thay đổi):</label>
+                <input type="file" name="fileUpload" />
+            </div>
+        </div>
+
+        @* LỖI ĐÃ SỬA: Xóa bỏ div 'editor-label' thừa và gộp 2 Label cho DeptId *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.DeptId, "Phòng ban", new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @* Dùng ViewBag.DeptId đã được truyền từ Controller *@
+                @Html.DropDownListFor(model => model.DeptId, (SelectList)ViewBag.DeptId, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.DeptId, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="col-md-offset-2 col-md-10">
+                <input type="submit" value="Lưu thay đổi" class="btn btn-primary" />
+            </div>
+        </div>
+    </fieldset>
+}
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

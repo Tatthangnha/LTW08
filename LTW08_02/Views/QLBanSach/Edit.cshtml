@@ -1,0 +1,82 @@
+﻿@model LTW08_02.Models.Sach
+
+@{
+    ViewBag.Title = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Edit</h2>
+
+
+@using (Html.BeginForm("Edit", "QLBanSach", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true)
+
+    <fieldset>
+        <legend>Thông tin Sách</legend>
+
+        @Html.HiddenFor(model => model.MaSach) @* Cần thiết để biết sách nào đang được sửa *@
+        @Html.HiddenFor(model => model.AnhBia) @* Giữ tên ảnh cũ nếu không upload ảnh mới *@
+
+        @* Trường Tên Sách (Giả sử bạn có) *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.TenSach, new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.TenSach, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.TenSach, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Trường Mô Tả *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.MoTa, new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                <textarea name="MoTa" class="form-control">@Model.MoTa</textarea>
+                @Html.ValidationMessageFor(model => model.MoTa, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Trường Ảnh Bìa *@
+        <div class="form-group">
+            @Html.Label("Ảnh Bìa", new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                <img src="@Url.Content("~/Content/HinhAnhSP/" + Model.AnhBia)" width="120px" /> (Ảnh hiện tại)
+                <br /><br />
+                <label>Chọn ảnh mới (nếu muốn thay đổi):</label>
+                <input type="file" name="fileUpload" />
+            </div>
+        </div>
+
+        @* Trường Mã Chủ Đề (DropDownList) *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.MaChuDe, "Chủ đề", new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.DropDownListFor(model => model.MaChuDe, (SelectList)ViewBag.MaChuDe, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.MaChuDe, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Trường Mã NXB (Nếu có) *@
+        @* <div class="form-group">
+                @Html.LabelFor(model => model.MaNXB, "NXB", new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.DropDownListFor(model => model.MaNXB, (SelectList)ViewBag.MaNXB, new { @class = "form-control" })
+                    @Html.ValidationMessageFor(model => model.MaNXB, "", new { @class = "text-danger" })
+                </div>
+            </div> *@
+
+        <div class="form-group">
+            <div class="col-md-offset-2 col-md-10">
+                <input type="submit" value="Lưu thay đổi" class="btn btn-primary" />
+            </div>
+        </div>
+    </fieldset>
+}
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

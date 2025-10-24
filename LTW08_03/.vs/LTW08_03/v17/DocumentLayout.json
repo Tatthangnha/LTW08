@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\controllers\\qlnhansucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:controllers\\qlnhansucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\showemplparameter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\showemplparameter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\_sidebardeptpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\_sidebardeptpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\bangemployeedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\bangemployeedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\models\\employee_deparmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:models\\employee_deparmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\models\\tbl_employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:models\\tbl_employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\models\\tbl_department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:models\\tbl_department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_03\\views\\qlnhansu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84DAEC54-9892-4B9A-8A15-1BDB6254CAB6}|LTW08_03.csproj|solutionrelative:views\\qlnhansu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:43:02.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShowEmplParameter.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\ShowEmplParameter.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\ShowEmplParameter.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\ShowEmplParameter.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\ShowEmplParameter.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:41:16.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_SidebarDeptPartial.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\_SidebarDeptPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\_SidebarDeptPartial.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\_SidebarDeptPartial.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\_SidebarDeptPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:40:56.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BangEmployeeDepartment.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\BangEmployeeDepartment.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\BangEmployeeDepartment.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\BangEmployeeDepartment.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\BangEmployeeDepartment.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:36:05.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee_DeparmentViewModel.cs",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Models\\Employee_DeparmentViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\Employee_DeparmentViewModel.cs",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Models\\Employee_DeparmentViewModel.cs",
+              "RelativeToolTip": "Models\\Employee_DeparmentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:29:53.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "tbl_Department.cs",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Models\\tbl_Department.cs",
+              "RelativeDocumentMoniker": "Models\\tbl_Department.cs",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Models\\tbl_Department.cs",
+              "RelativeToolTip": "Models\\tbl_Department.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:24:24.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "tbl_Employee.cs",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Models\\tbl_Employee.cs",
+              "RelativeDocumentMoniker": "Models\\tbl_Employee.cs",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Models\\tbl_Employee.cs",
+              "RelativeToolTip": "Models\\tbl_Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:24:23.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\Edit.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Edit.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\Edit.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:11:59.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\Delete.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Delete.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\Delete.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:10:55.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\Details.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Details.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:09:11.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\Create.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Create.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAB0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:05:08.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:03:43.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\QLNhanSu\\Index.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Views\\QLNhanSu\\Index.cshtml",
+              "RelativeToolTip": "Views\\QLNhanSu\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAArwDQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:03:22.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QLNhanSuController.cs",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Controllers\\QLNhanSuController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QLNhanSuController.cs",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_03\\Controllers\\QLNhanSuController.cs",
+              "RelativeToolTip": "Controllers\\QLNhanSuController.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAUwOUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:01:48.936Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

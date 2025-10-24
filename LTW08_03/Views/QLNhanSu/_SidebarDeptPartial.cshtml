@@ -1,0 +1,20 @@
+﻿@model List<LTW08_03.Models.tbl_Department>
+
+<div class="sidebar">
+    <h4>Danh sách Phòng ban</h4>
+    <ul class="nav nav-pills nav-stacked">
+        @* Thêm liên kết "Tất cả nhân viên" *@
+        <li>
+            @Html.ActionLink("Tất cả nhân viên", "ShowEmplParameter", "QLNhanSu", new { id = (int?)null }, new { @class = "list-group-item" })
+        </li>
+
+        @* Lặp qua danh sách phòng ban *@
+        @foreach (var dept in Model)
+        {
+            <li>
+                @* Khi click, nó sẽ gọi Action ShowEmplParameter với DeptId tương ứng *@
+                @Html.ActionLink(dept.Name, "ShowEmplParameter", "QLNhanSu", new { id = dept.DeptId }, new { @class = "list-group-item" })
+            </li>
+        }
+    </ul>
+</div>

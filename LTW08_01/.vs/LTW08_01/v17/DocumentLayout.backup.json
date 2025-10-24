@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\views\\home\\themmoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:views\\home\\themmoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|d:\\b\u00E0i h\u1ECDc\\laptrinhweb\\ltw08\\ltw08_01\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{16BDDBEF-1B3C-4758-8DA9-39D58606D9F5}|LTW08_01.csproj|solutionrelative:models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T08:25:30.867Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAIA+wDgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:24:23.171Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Details.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T09:04:52.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Delete.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Home\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T09:05:11.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:50:49.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Edit.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T08:48:47.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ThemMoi.cshtml",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\ThemMoi.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ThemMoi.cshtml",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Views\\Home\\ThemMoi.cshtml",
+              "RelativeToolTip": "Views\\Home\\ThemMoi.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T08:28:09.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "Models\\Model1.edmx",
+              "ToolTip": "D:\\b\u00E0i h\u1ECDc\\LapTrinhWeb\\LTW08\\LTW08_01\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-21T08:23:38.998Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
